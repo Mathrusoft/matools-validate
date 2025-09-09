@@ -1,0 +1,56 @@
+{
+    "name": "matools-validate",
+    "version": "0.0.1",
+    "description": "A comprehensive validation library for Indian identifiers including Phone numbers, IFSC codes, PAN, GSTIN, Aadhaar, and Pincodes",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "files": ["dist", "README.md", "LICENSE"],
+    "scripts": {
+      "build": "tsc",
+      "dev": "tsc --watch",
+      "test": "tsc && node dist/test.js",
+      "test:js": "node test.js",
+      "prepublishOnly": "npm run build"
+    },
+    "keywords": [
+      "india", 
+      "indian", 
+      "validation", 
+      "validator", 
+      "phone", 
+      "mobile", 
+      "ifsc", 
+      "bank", 
+      "pan", 
+      "gstin", 
+      "gst", 
+      "aadhaar", 
+      "aadhar", 
+      "pincode", 
+      "postal", 
+      "typescript"
+    ],
+    "author": {
+      "name": "Sharan Angadi",
+      "email": "angadisharana@gmail.com"
+    },
+    "license": "Apache-2.0",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Mathrusoft/matools-validate.git"
+    },
+    "homepage": "https://github.com/Mathrusoft/matools-validate#readme",
+    "bugs": {
+      "url": "https://github.com/Mathrusoft/matools-validate/issues"
+    },
+    "engines": {
+      "node": ">=14.0.0"
+    },
+    "devDependencies": {
+      "typescript": "^5.3.3"
+    },
+    "dependencies": {
+      "libphonenumber-js": "^1.10.30"
+    }
+  }
+  
